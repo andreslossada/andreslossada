@@ -2,7 +2,7 @@
 
 <!-- Banner: SVG animated typing -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=2000&pause=1000&color=15F73E&background=000000&multiline=true&random=true&width=430&height=136&lines=Andres+Lossada;Full-Stack+Web+Developer;TypeScript+%E2%9A%A1+React+%E2%9A%A1+Astro;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=2000&pause=1000&color=15F73E&background=000000&vCenter=true&multiline=true&random=true&width=430&height=136&lines=Andres+Lossada;Full-Stack+Web+Developer;TypeScript+%E2%9A%A1+React+%E2%9A%A1+Astro;" alt="Typing SVG" />
 </a>
 
 <br/>
