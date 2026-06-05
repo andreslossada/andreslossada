@@ -29,21 +29,3 @@
 ```
 
 I build fast, accessible and well-crafted web products. From interactive front-ends to headless CMS architectures, I focus on clean abstractions, performance, and shipping.
-
----
-
-## `$ ./stats.sh`
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=andreslossada&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00FF94&icon_color=00FF94&text_color=c9d1d9" height="180" alt="GitHub Stats" />
-<img src="https://github-readme-streak-stats.herokuapp.com?user=andreslossada&theme=tokyonight&hide_border=true&background=0D1117&ring=00FF94&fire=00FF94&currStreakLabel=00FF94&sideLabels=00FF94&dates=c9d1d9" height="180" alt="Streak Stats" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=andreslossada&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00FF94&text_color=c9d1d9" height="160" alt="Top Languages" />
-<img src="https://github-profile-trophy.vercel.app/?username=andreslossada&theme=tokyonight&no-frame=true&row=1&column=6&title_color=00FF94&text_color=c9d1d9" alt="Trophies" />
-
-</div>
-
-<sub align="center">:wave: [Back to top](#)</sub>
