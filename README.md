@@ -2,13 +2,13 @@
 
 <!-- Banner: SVG animated typing -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=32&pause=1000&color=00FF94&center=true&vCenter=true&multiline=true&width=720&height=160&lines=Andres+Lossada;Full-Stack+Web+Developer;TypeScript+%E2%9A%A1+Astro+%E2%9A%A1+React+%E2%9A%A1+Python" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=30&pause=300&color=00FF94&center=true&vCenter=true&multiline=true&width=720&height=200&lines=Andres+Lossada;Full-Stack+Web+Developer;TypeScript+%E2%9A%A1+React+%E2%9A%A1+Astro;Building+fast+web+experiences;Open+to+remote+work+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <!-- Social / contact badges -->
-[![Portfolio](https://img.shields.io/badge/Portfolio-andreslossada.dev-00FF94?style=for-the-badge&logo=vercel&logoColor=black)](https://andreslossada.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-andreslossada.vercel.app-00FF94?style=for-the-badge&logo=vercel&logoColor=black)](https://andreslossada.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/andreslossada)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andres@andreslossada.dev)
 [![Location](https://img.shields.io/badge/Venezuela-Remote-1f6feb?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
@@ -32,43 +32,6 @@ I build fast, accessible and well-crafted web products. From interactive front-e
 
 ---
 
-## `$ cat package.json`
-
-```json
-{
-  "name": "andreslossada",
-  "role": "Full-Stack Developer",
-  "status": "Open to work — Full-time / Remote",
-  "stack": {
-    "languages":  ["TypeScript", "JavaScript", "Python", "HTML", "CSS"],
-    "frontend":   ["React", "Next.js", "Astro", "Tailwind CSS"],
-    "backend":    ["Node.js", "REST APIs"],
-    "databases":  ["PostgreSQL", "Supabase"],
-    "cms":        ["Sanity", "Contentful"],
-    "tooling":    ["Git", "Vite", "Vercel", "Figma"]
-  },
-  "currentlyLearning": ["System design", "AI integrations"]
-}
-```
-
----
-
-## `$ ls -la ~/projects/`
-
-<div align="center">
-
-| Project | Stack | Description |
-|---|---|---|
-| **[fomoccs](https://github.com/andreslossada/fomoccs)** | `Python` | Interactive map of upcoming events in the BsAs area. |
-| **[artist-portfolio](https://github.com/andreslossada/artist-portfolio)** | `TypeScript` | Custom-built portfolio site for an artist. |
-| **[portfolio](https://andreslossada.dev)** | `Astro` `TypeScript` | My personal portfolio — `andreslossada.dev`. |
-
-</div>
-
-> More in my [pinned repositories](https://github.com/andreslossada?tab=repositories).
-
----
-
 ## `$ ./stats.sh`
 
 <div align="center">
@@ -83,23 +46,4 @@ I build fast, accessible and well-crafted web products. From interactive front-e
 
 </div>
 
----
-
-## `$ ./hire-me.sh`
-
-```bash
-> I'm currently open to full-time remote roles.
-> Let's build something together.
-
-→ Portfolio:  https://andreslossada.dev
-→ LinkedIn:   https://linkedin.com/in/andreslossada
-→ Email:      andres@andreslossada.dev
-```
-
-<div align="center">
-
-*"From code to workflow, I make it click."*
-
-<sub>:wave: [Back to top](#)</sub>
-
-</div>
+<sub align="center">:wave: [Back to top](#)</sub>
