@@ -17,14 +17,4 @@
 
 ---
 
-## `$ whoami`
-
-```text
-> name:        Andres Lossada
-> role:        Full-Stack Web Developer
-> location:    Venezuela  (UTC-4)  — open to remote worldwide
-> status:      Available for full-time opportunities
-> philosophy:  Ship code that's readable today and maintainable tomorrow.
-```
-
 I build fast, accessible and well-crafted web products. From interactive front-ends to headless CMS architectures, I focus on clean abstractions, performance, and shipping.
